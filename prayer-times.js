@@ -2,15 +2,8 @@
 var PRAYER_TIMES = {
   "city": "Castrop-Rauxel",
   "districtId": "10964",
-  "generatedAt": "2026-11-23T13:12:08.638Z",
+  "generatedAt": "2026-11-30T13:58:20.223Z",
   "days": {
-    "2026-11-23": {"hicri":"14 Cemaziyelahir 1448","imsak":"06:02","gunes":"07:55","ogle":"12:22","ikindi":"14:16","aksam":"16:39","yatsi":"18:19"},
-    "2026-11-24": {"hicri":"15 Cemaziyelahir 1448","imsak":"06:04","gunes":"07:56","ogle":"12:22","ikindi":"14:15","aksam":"16:38","yatsi":"18:18"},
-    "2026-11-25": {"hicri":"16 Cemaziyelahir 1448","imsak":"06:05","gunes":"07:58","ogle":"12:23","ikindi":"14:14","aksam":"16:37","yatsi":"18:17"},
-    "2026-11-26": {"hicri":"17 Cemaziyelahir 1448","imsak":"06:06","gunes":"07:59","ogle":"12:23","ikindi":"14:14","aksam":"16:36","yatsi":"18:16"},
-    "2026-11-27": {"hicri":"18 Cemaziyelahir 1448","imsak":"06:07","gunes":"08:01","ogle":"12:23","ikindi":"14:13","aksam":"16:35","yatsi":"18:16"},
-    "2026-11-28": {"hicri":"19 Cemaziyelahir 1448","imsak":"06:09","gunes":"08:02","ogle":"12:24","ikindi":"14:13","aksam":"16:35","yatsi":"18:15"},
-    "2026-11-29": {"hicri":"20 Cemaziyelahir 1448","imsak":"06:10","gunes":"08:04","ogle":"12:24","ikindi":"14:12","aksam":"16:34","yatsi":"18:15"},
     "2026-11-30": {"hicri":"21 Cemaziyelahir 1448","imsak":"06:11","gunes":"08:05","ogle":"12:24","ikindi":"14:12","aksam":"16:33","yatsi":"18:14"},
     "2026-12-01": {"hicri":"22 Cemaziyelahir 1448","imsak":"06:12","gunes":"08:07","ogle":"12:25","ikindi":"14:11","aksam":"16:32","yatsi":"18:14"},
     "2026-12-02": {"hicri":"23 Cemaziyelahir 1448","imsak":"06:13","gunes":"08:08","ogle":"12:25","ikindi":"14:11","aksam":"16:32","yatsi":"18:13"},
